@@ -14,20 +14,6 @@
 
 <br />
 
-<!-- Контакты и социальные сети -->
-<p align="center">
-  <a href="https://t.me/danilakharkin">
-    <img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Telegram" />
-  </a>
-  <a href="mailto:hello@example.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=7C3AED" alt="Email" />
-  </a>
-  <a href="https://github.com/danilakharkin?tab=repositories">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=E6EDF3" alt="Portfolio" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=danilakharkin&style=for-the-badge&color=7C3AED&label=VIEWS" alt="Profile views" />
-</p>
-
 </div>
 
 <br />
