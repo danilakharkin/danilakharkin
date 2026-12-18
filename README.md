@@ -21,18 +21,13 @@
   <summary><b>👨‍💻 Обо мне (нажми, чтобы свернуть)</b></summary>
   <br />
 
-  ```ts
-  const developer = {
-  username: "danilakharkin",
-  role: "Software Engineer / Fullstack Developer",
-  focus: [
-    "AI & Machine Learning",
-    "System Architecture",
-    "Android Development",
-    "Backend Engineering",
-    "Performance Optimization",
-    "Creative Development"
-  ],
-  currentGoal: "Building scalable systems and intelligent products",
-  contact: "Open to interesting projects and collaborations"
-};
+<details open>
+  <summary><b>About Me</b></summary>
+  <br />
+
+  **Software Engineer | AI & Systems Development**
+
+  I build software systems, Android applications, and AI-powered tools. My focus spans system architecture, backend engineering, performance optimization, and automation.
+
+  I develop independent projects, experiment with new technologies, and explore how software works under the hood.
+</details>
