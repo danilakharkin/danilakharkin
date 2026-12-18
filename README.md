@@ -16,10 +16,6 @@
 
 <br />
 
-<!-- Сворачиваемый блок: О себе -->
-<details open>
-  <summary><b>👨‍💻 Обо мне (нажми, чтобы свернуть)</b></summary>
-  <br />
 
 <details open>
   <summary><b>About Me</b></summary>
