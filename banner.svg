@@ -1,0 +1,168 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+
+    <linearGradient id="neonText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#7C3AED;#C084FC;#00E5FF" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#C084FC;#00E5FF;#7C3AED" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="borderLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 62px;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      animation: fadeSlide 1.1s ease-out both;
+    }
+
+    .subtitle {
+      font-family: 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+      font-size: 19px;
+      fill: #8B949E;
+      letter-spacing: 0.4px;
+      animation: fadeSlide 1.4s ease-out both;
+    }
+
+    .prompt {
+      font-family: 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+      font-size: 16px;
+      fill: #00E5FF;
+      animation: fadeSlide 0.8s ease-out both;
+    }
+
+    .cursor {
+      fill: #00E5FF;
+      animation: blink 1s step-end infinite;
+    }
+
+    .orb-1 {
+      animation: floatA 9s ease-in-out infinite;
+    }
+
+    .orb-2 {
+      animation: floatB 11s ease-in-out infinite;
+    }
+
+    .scanline {
+      animation: scan 5s linear infinite;
+    }
+
+    .chip {
+      animation: floatChip 6s ease-in-out infinite;
+    }
+
+    .chip-delay {
+      animation: floatChip 6s ease-in-out infinite;
+      animation-delay: -3s;
+    }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(28px, -18px); }
+    }
+
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-24px, 20px); }
+    }
+
+    @keyframes floatChip {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes scan {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(1200px); }
+    }
+
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="1200" height="320" fill="url(#bgGrad)" />
+    <rect width="1200" height="320" fill="url(#grid)" />
+
+    
+    <circle class="orb-1" cx="210" cy="95" r="210" fill="url(#glowCyan)" />
+    <circle class="orb-2" cx="990" cy="230" r="240" fill="url(#glowViolet)" />
+
+    
+    <rect class="scanline" x="0" y="0" width="520" height="3" fill="url(#borderLine)" />
+
+    
+    <circle cx="48" cy="40" r="6" fill="#FF5F56" fill-opacity="0.85" />
+    <circle cx="68" cy="40" r="6" fill="#FFBD2E" fill-opacity="0.85" />
+    <circle cx="88" cy="40" r="6" fill="#27C93F" fill-opacity="0.85" />
+
+    
+    <text class="prompt" x="600" y="96" text-anchor="middle">~/github $ whoami --style=minimal</text>
+
+    
+    <text class="title" x="600" y="176" text-anchor="middle" fill="url(#neonText)">danilakharkin</text>
+
+    
+    <text class="subtitle" x="590" y="220" text-anchor="middle">Developer  •  UI/UX  •  Creative Code</text>
+    <rect class="cursor" x="782" y="204" width="9" height="19" rx="2" />
+
+    
+    <g class="chip">
+      <rect x="82" y="148" width="84" height="30" rx="8" fill="#161B22" stroke="#00E5FF" stroke-opacity="0.45" />
+      <text x="124" y="168" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#00E5FF">&lt;code/&gt;</text>
+    </g>
+
+    <g class="chip-delay">
+      <rect x="1030" y="128" width="90" height="30" rx="8" fill="#161B22" stroke="#7C3AED" stroke-opacity="0.55" />
+      <text x="1075" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#C084FC">design()</text>
+    </g>
+
+    
+    <rect x="0" y="317" width="1200" height="3" fill="url(#borderLine)" />
+  </g>
+
+  
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" stroke="#30363D" stroke-width="1.5" />
+</svg>
