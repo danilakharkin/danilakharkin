@@ -39,9 +39,16 @@
 
   ```ts
   const developer = {
-    username: "danilakharkin",
-    role: "Frontend / Fullstack Developer", // ← замени на свою специализацию
-    focus: ["Clean Architecture", "UI/UX", "Performance", "Animations"],
-    currentGoal: "Создавать выразительные и быстрые веб-продукты",
-    contact: "Открыт к сотрудничеству и pet-проектам"
-  };
+  username: "danilakharkin",
+  role: "Software Engineer / Fullstack Developer",
+  focus: [
+    "AI & Machine Learning",
+    "System Architecture",
+    "Android Development",
+    "Backend Engineering",
+    "Performance Optimization",
+    "Creative Development"
+  ],
+  currentGoal: "Building scalable systems and intelligent products",
+  contact: "Open to interesting projects and collaborations"
+};
